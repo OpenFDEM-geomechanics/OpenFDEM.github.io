@@ -90,6 +90,69 @@ p.app-subhead::before {
     content: "\2022\00a0\00a0";  /* 圆点 + 两个空格 */
 }
 
+/* ===== Homepage What's New feature ===== */
+#what-s-new > h2 {
+    padding-bottom: 0.45rem;
+    border-bottom: 2px solid #d9dee1;
+    margin-bottom: 1rem;
+}
+
+.whats-new-feature {
+    display: grid;
+    grid-template-columns: minmax(0, 0.82fr) minmax(0, 1.18fr);
+    align-items: center;
+    gap: 2rem;
+    margin: 0 0 2.5rem;
+}
+
+.whats-new-copy h3 {
+    margin: 0 0 0.75rem;
+    color: #29373d;
+    font-size: 1.55rem;
+    line-height: 1.3;
+}
+
+.whats-new-copy p {
+    margin: 0 0 1rem;
+    color: #4d5960;
+    line-height: 1.65;
+}
+
+.whats-new-badge {
+    display: inline-block;
+    margin-left: 0.35rem;
+    padding: 0.14rem 0.42rem;
+    border-radius: 3px;
+    background: #b54f43;
+    color: #fff;
+    font-size: 0.68rem;
+    font-weight: 700;
+    vertical-align: middle;
+}
+
+.whats-new-link {
+    color: #246f89;
+    font-weight: 650;
+    text-decoration: none;
+    border-bottom: 1px solid currentColor;
+    padding-bottom: 0.12rem;
+}
+
+.whats-new-link:hover {
+    color: #174b60;
+}
+
+.whats-new-feature video {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 1600 / 1072;
+    object-fit: cover;
+    border-radius: 4px;
+    background: #f4f5f6;
+    pointer-events: none;
+}
+
 /* ===== 3D fluid-solid coupling showcase ===== */
 .coupling3d-methods {
     display: grid;
@@ -114,14 +177,6 @@ p.app-subhead::before {
 
 .coupling3d-method-fem {
     --method-accent: #bf7051;
-}
-
-.coupling3d-method img {
-    display: block;
-    width: 100%;
-    aspect-ratio: 1600 / 1072;
-    object-fit: cover;
-    background: #f4f5f6;
 }
 
 .coupling3d-method-copy {
@@ -209,10 +264,15 @@ p.app-subhead::before {
 }
 
 @media (max-width: 650px) {
+    .whats-new-feature,
     .coupling3d-methods,
     .coupling3d-grid,
     .coupling3d-grid-three {
         grid-template-columns: 1fr;
+    }
+
+    .whats-new-feature {
+        gap: 1rem;
     }
 
     .coupling3d-methods .coupling3d-method:last-child {

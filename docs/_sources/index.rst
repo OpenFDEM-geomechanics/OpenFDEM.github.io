@@ -26,9 +26,10 @@ What is OpenFDEM
 **OpenFDEM** is a free and open finite-discrete element simulation framework for
 accurately and efficiently solving diverse **multiscale, multiphase, and
 multiphysics** (3M) problems. Based on the **Finite-Discrete Element Method (FDEM)** , OpenFDEM integrates advanced
-numerical methods, including the Material Point Method (MPM), Phase-Field Method
-(PFM), and Finite Difference Method (FDM), to simulate complex problems involving
-solid mechanics, fluid dynamics, heat transfer, and their coupled processes.
+numerical methods, including Smoothed Particle Hydrodynamics (SPH), the Material
+Point Method (MPM), Phase-Field Method (PFM), and Finite Difference Method (FDM),
+to simulate complex problems involving solid mechanics, fluid dynamics, heat
+transfer, and their coupled processes.
 Developed in C++, OpenFDEM provides flexible modules for geometry, mesh, and
 material management. It is widely applicable to fracture, fragmentation, impact,
 fluid-solid interaction, and large-deformation problems.
@@ -68,7 +69,6 @@ and concrete.
      </video>
      <p style="color:#555;font-style:italic;margin-top:4px;">Figure 2. Simulation of glass fragmentation (Left: continuous method; Middle: continuum damage method; Right: FDEM simulation).</p>
    </div>
-
 
 Applications of OpenFDEM
 ------------------------
@@ -192,6 +192,25 @@ block movement, structural failure, and composite material interface damage.
      </div>
      <p style="color:#555;font-style:italic;margin-top:4px;">Figure 8. Complex interface contact simulation (left) and dynamic updating of contact lists (right).</p>
    </div>
+
+
+What's New
+----------
+
+.. raw:: html
+
+   <section class="whats-new-feature">
+     <div class="whats-new-copy">
+       <h3>3D Fluid–Solid Coupling <span class="whats-new-badge">NEW</span></h3>
+       <p>OpenFDEM brings free-surface flow, particle motion, and structural response together in a unified SPH–DEM–FEM framework. From waves and flexible barriers to debris moving through the mountain terrain of Gyirong, explore three-dimensional simulations of fluid-solid interaction.</p>
+       <a class="whats-new-link" href="rst_about_introduction/fluid_solid_coupling_3d.html">Explore the simulations <span aria-hidden="true">&rarr;</span></a>
+     </div>
+     <video autoplay loop muted playsinline preload="metadata"
+            poster="_static/videos/coupling3d/net-impact.jpg"
+            aria-label="Fluid–Particle Impact on a Flexible Net">
+       <source src="_static/videos/coupling3d/net-impact.mp4" type="video/mp4">
+     </video>
+   </section>
 
 
 Usage Statistics
