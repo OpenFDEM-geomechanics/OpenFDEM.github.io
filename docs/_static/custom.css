@@ -90,3 +90,133 @@ p.app-subhead::before {
     content: "\2022\00a0\00a0";  /* 圆点 + 两个空格 */
 }
 
+/* ===== 3D fluid-solid coupling showcase ===== */
+.coupling3d-methods {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 1rem;
+    margin: 1.5rem 0 1.75rem;
+}
+
+.coupling3d-method {
+    --method-accent: #34799b;
+    min-width: 0;
+    overflow: hidden;
+    border: 1px solid #dce2e5;
+    border-top: 3px solid var(--method-accent);
+    border-radius: 4px;
+    background: #fff;
+}
+
+.coupling3d-method-dem {
+    --method-accent: #58825a;
+}
+
+.coupling3d-method-fem {
+    --method-accent: #bf7051;
+}
+
+.coupling3d-method img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 1600 / 1072;
+    object-fit: cover;
+    background: #f4f5f6;
+}
+
+.coupling3d-method-copy {
+    padding: 0.9rem 1rem 1rem;
+}
+
+.coupling3d-method-copy h3 {
+    margin: 0 0 0.35rem;
+    color: var(--method-accent);
+    font-size: 1.2rem;
+}
+
+.coupling3d-method-copy p {
+    margin: 0.35rem 0 0;
+    color: #4d5960;
+}
+
+.coupling3d-method-copy .coupling3d-method-name {
+    color: #28343a;
+    font-weight: 600;
+}
+
+.coupling3d-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1.8rem 1.4rem;
+    margin: 1rem 0 2.5rem;
+}
+
+.coupling3d-grid-three {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 1.4rem;
+}
+
+.coupling3d-item {
+    min-width: 0;
+}
+
+.coupling3d-item video,
+.coupling3d-featured video {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 1600 / 1072;
+    background: #f4f5f6;
+    border: 1px solid #d9dde2;
+    border-radius: 4px;
+    pointer-events: none;
+}
+
+.coupling3d-caption {
+    padding-top: 0.65rem;
+}
+
+.coupling3d-caption h3 {
+    margin: 0 0 0.4rem;
+    color: #29373d;
+    font-size: 1.08rem;
+    line-height: 1.35;
+}
+
+.coupling3d-caption p {
+    margin: 0;
+    color: #58636a;
+    line-height: 1.55;
+}
+
+.coupling3d-featured {
+    margin: 1.5rem 0 2rem;
+}
+
+.coupling3d-featured video {
+    border-radius: 4px;
+}
+
+@media (max-width: 900px) {
+    .coupling3d-methods,
+    .coupling3d-grid-three {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .coupling3d-methods .coupling3d-method:last-child {
+        grid-column: 1 / -1;
+    }
+}
+
+@media (max-width: 650px) {
+    .coupling3d-methods,
+    .coupling3d-grid,
+    .coupling3d-grid-three {
+        grid-template-columns: 1fr;
+    }
+
+    .coupling3d-methods .coupling3d-method:last-child {
+        grid-column: auto;
+    }
+}
+
